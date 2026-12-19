@@ -1,9 +1,29 @@
 {
+  "client_id": "https://cdn.jsdelivr.net/gh/bitmammoth/qh-cimd@main/indeed-cimd.json",
   "client_name": "qh-mcp-remote",
-  "redirect_uris": ["http://localhost:4821/oauth/callback"],
+  "redirect_uris": [
+    "http://localhost:4821/oauth/callback"
+  ],
   "token_endpoint_auth_method": "none",
-  "grant_types": ["authorization_code", "refresh_token"],
-  "response_types": ["code"],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
   "id_token_signed_response_alg": "RS256",
+  "jwks": {
+    "keys": [
+      {
+        "kty": "RSA",
+        "n": "trk9BEBAj6JFoP3bgh5oHoUSJxE01ZNWWKwhLKKUkLcO_AyGMqUuH1jF0OSE-YMPgIzgCOBIcOeorbO1kc6YaCM6TCDzsX4aNFS1GYZA-LjsspQUH1OVMkXHj_a-ffQMffXNt1B7Em-57ywmRc-wUXJ_0XMZk7JDHaFKClujJhqEPXY-bKZRFw77e904eSm7mVzenuEACf8PoBs3urrAj0lr-SlMD003tomx-8r4j1-D7q66OVzlmzwJd_2nWJEX9k3y5kMacmxe9j-Kmdx5FV15ymPPe-rMZZnxLxZN1WJzqYlHoYSPRY3n77GwVpj1qM9tckSwYJEBo_MJGnuGjQ",
+        "e": "AQAB",
+        "use": "sig",
+        "alg": "RS256",
+        "kid": "qh-indeed-1"
+      }
+    ]
+  },
   "scope": "job_seeker.company.details.read job_seeker.jobs.search job_seeker.profile.read offline_access"
 }
