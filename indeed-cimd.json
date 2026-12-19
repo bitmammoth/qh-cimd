@@ -1,0 +1,9 @@
+{
+  "client_name": "qh-mcp-remote",
+  "redirect_uris": ["http://localhost:4821/oauth/callback"],
+  "token_endpoint_auth_method": "none",
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "id_token_signed_response_alg": "RS256",
+  "scope": "job_seeker.company.details.read job_seeker.jobs.search job_seeker.profile.read offline_access"
+}
